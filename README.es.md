@@ -6,7 +6,7 @@
 
 El proyecto está en desarrollo activo. La versión actual es una build temprana jugable que cubre **Riverwood y sus alrededores** junto con los sistemas principales ya implementados, avanzando progresivamente hacia el juego completo.
 
-- 🎥 **Avances y gameplay:** [YouTube (@SkyriminUnity)](https://www.youtube.com/@SkyriminUnity)
+- 🎥 **Avances y gameplay:** [YouTube (@FrostXLProject)](https://www.youtube.com/@FrostXLProject)
 - 📦 **Descargas:** [GitHub Releases](../../releases)
 - ☕ **Apoyar el desarrollo:** [Ko-fi (frostxlproject)](https://ko-fi.com/frostxlproject)
 
