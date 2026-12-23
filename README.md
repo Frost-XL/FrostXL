@@ -6,17 +6,15 @@
 
 The project is under active development. The current release is an early playable build covering **Riverwood and its surroundings** along with the core gameplay systems implemented so far, on the road toward porting the full game.
 
+- 🎥 **Development updates & gameplay:** [YouTube (@SkyriminUnity)](https://www.youtube.com/@SkyriminUnity)
+- 📦 **Downloads:** [GitHub Releases](../../releases)
+- ☕ **Support development:** [Ko-fi (frostxlproject)](https://ko-fi.com/frostxlproject)
+
 > [!IMPORTANT]
 > **This repository hosts release binaries (GitHub Releases) and issue tracking only.** The source code is not public.
 
 > [!NOTE]
-> **Legal Notice & Ownership Requirement:** FrostXL **does not include or redistribute** any original *Skyrim* models, textures, audio, text, or game data. A legitimate, up-to-date local PC installation of **Skyrim Special Edition** is required. Original game files are opened strictly in read-only mode to generate local prepared data on your machine. This is an independent fan project and is not affiliated with or endorsed by Bethesda Game Studios or ZeniMax Media.
-
----
-
-## Download
-
-Download the latest `.zip` archive from the **[Releases](../../releases)** page.
+> **Legal Notice & Ownership Requirement:** FrostXL is a free, independent fan project and **does not include or redistribute** any original *Skyrim* models, textures, audio, text, or game data. A legitimate, up-to-date local PC installation of **Skyrim Special Edition** is required. Original game files are opened strictly in read-only mode to generate local prepared data on your machine. Not affiliated with or endorsed by Bethesda Game Studios or ZeniMax Media.
 
 ---
 
@@ -43,12 +41,20 @@ While the long-term goal is to support the entire game, the current build includ
 
 ---
 
+## Security & Privacy
+
+- **100% offline:** FrostXL does not connect to the internet, collect telemetry, or require any account (you can run it offline or block it in Windows Firewall without affecting anything).
+- **Portable & no admin required:** It only reads your Skyrim installation in read-only mode and only writes inside its own folder (`PreparedDemo/`, `Saves/`, `UserData/`).
+- **Windows SmartScreen:** Because the executable is not signed with a commercial certificate, Windows SmartScreen will show an *"Unknown publisher"* warning on first launch. VirusTotal scan links are included in each release description.
+
+---
+
 ## Installation & First Launch
 
 1. Download the `.zip` archive from **[Releases](../../releases)**.
 2. Extract it to a folder with write permissions (e.g. `C:\Games\FrostXL`; avoid `C:\Program Files`).
 3. Run **`FrostXL.exe`** *(or `SkyrimUnity.exe` if you kept the original binary name)*.
-   - *Because this is an unsigned independent executable, Windows SmartScreen may show a warning. Click **More info → Run anyway**.*
+   - *If Windows SmartScreen appears, click **More info → Run anyway**.*
 4. In the **launcher**:
    - Select your *Skyrim Special Edition* installation folder (Steam libraries are detected automatically).
    - Choose your **Text** and **Voices** languages, and adjust resolution or visual settings in the **Graphics** tab if desired.
@@ -85,3 +91,9 @@ If you run into a bug, please open an **[Issue](../../issues)** and include:
 - FrostXL release version.
 - GPU, CPU, and display resolution.
 - Steps to reproduce the issue (plus a screenshot and `SkyrimUnityLauncher.import.log` or the game log if relevant).
+
+---
+
+## Support the Project
+
+FrostXL is completely free. If you enjoy the project and would like to support its continued development, you can optionally contribute on **[Ko-fi](https://ko-fi.com/frostxlproject)**.
